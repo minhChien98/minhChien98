@@ -24,14 +24,21 @@
 
 ### 🧑‍💻 About me
 
-- 🌐 Full-stack developer working mostly in **TypeScript**, from the UI down to the database.
-- ⚛️ **Next.js / React** with Tailwind & React Query on the front, **Node.js / Express / NestJS** with MongoDB on the back.
-- 🤖 I build **AI-powered products**, **Telegram bots**, automation and **Web3** tools.
-- 📱 Started on mobile with **Flutter** and **React Native**, still happy to ship apps.
+- 🌐 **Full-stack engineer** with 8+ years of shipping production software, end to end in **TypeScript** — from product UI to APIs, databases and deployment.
+- 🤖 **Proficient in building AI-powered products**: I've shipped many apps on top of LLM and generative-AI APIs, from AI image / virtual try-on tools to chat assistants and AI automation workflows.
+- 📱 **Experienced mobile developer** with **Flutter** and **React Native** — many cross-platform apps built and shipped for iOS and Android.
+- ⚛️ **Expert in Next.js / React** (Tailwind, React Query, Redux, Ant Design) and **Node.js / Express / NestJS** backends with MongoDB, PostgreSQL and Redis.
+- ⛓️ Solid **Web3** experience: dApps, wallet integrations, on-chain monitoring and trading tools.
+- ⚙️ Builds **Telegram bots**, automation pipelines and internal tools that teams use every day.
 - 🔒 Most of my work lives in **private repos** — the stats above include them (aggregated, no code or names exposed).
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,nestjs,mongodb,postgres,firebase,flutter,docker,aws,git&perline=15" alt="Tech stack icons" />
+### 🧰 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,sass,react,nextjs,redux,tailwind,vite,webpack&perline=11" alt="Frontend" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,graphql,mongodb,postgres,mysql,redis,prisma,supabase,firebase&perline=11" alt="Backend and databases" /><br/>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,py,go,rust,solidity,jest,postman,figma&perline=11" alt="Mobile, languages and tools" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,aws,gcp,vercel,cloudflare,nginx,linux,git,githubactions&perline=9" alt="Cloud and DevOps" />
 </p>
 
 <picture>

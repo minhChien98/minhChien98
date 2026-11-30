@@ -100,7 +100,10 @@ const STACK_RULES = [
   ["Telegram bots", (d) => ["telegraf", "node-telegram-bot-api", "grammy"].some((k) => d.has(k))],
   ["Socket.IO", (d) => d.has("socket.io") || d.has("socket.io-client")],
   ["AWS SDK", (d) => d.has("aws-sdk") || [...d].some((k) => k.startsWith("@aws-sdk/"))],
-  ["AI SDKs", (d) => ["openai", "@anthropic-ai/sdk", "@google/generative-ai", "@google/genai", "ai"].some((k) => d.has(k))],
+  ["AI / LLM integrations", (d) =>
+    ["openai", "@anthropic-ai/sdk", "@google/generative-ai", "@google/genai", "ai", "langchain", "replicate",
+     "@huggingface/inference", "@fal-ai/client", "@fal-ai/serverless-client", "groq-sdk", "@mistralai/mistralai", "ollama"]
+      .some((k) => d.has(k)) || [...d].some((k) => k.startsWith("@ai-sdk/") || k.startsWith("@langchain/"))],
   ["Redux", (d) => d.has("redux") || d.has("@reduxjs/toolkit")],
   ["Vite", (d) => d.has("vite")],
   ["Firebase", (d) => d.has("firebase") || d.has("firebase-admin")],
@@ -219,12 +222,13 @@ function banner(t, a, user) {
 
 function overview(t, a) {
   const w = 830, h = 124;
+  const years = new Date().getUTCFullYear() - a.totals.since;
   const tiles = [
-    [fmt(a.totals.allTime), "contributions", `all-time, since ${a.totals.since}`],
-    [fmt(a.totals.lastYear), "last 12 months", "public + private"],
     [fmt(a.totals.projects), "projects", `${a.totals.privateProjects} private · ${a.totals.collabProjects} with teams`],
-    [fmt(a.totals.activeDays), "active days", `longest streak ${a.totals.longestStreak} days`],
-    [fmt(a.totals.prs), "pull requests", "opened"],
+    [`${years}+ years`, "building software", `since ${a.totals.since}`],
+    [String(a.stack.length), "frameworks & tools", "used across real projects"],
+    [fmt(a.totals.lastYear), "contributions", "in the last 12 months"],
+    [fmt(a.totals.allTime), "total contributions", "public + private"],
   ];
   const tw = (w - 48) / tiles.length;
   const body = tiles
