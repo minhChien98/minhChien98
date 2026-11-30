@@ -35,10 +35,10 @@
 ### 🧰 Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,sass,react,nextjs,redux,tailwind,vite,webpack&perline=11" alt="Frontend" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,graphql,mongodb,postgres,mysql,redis,prisma,supabase,firebase&perline=11" alt="Backend and databases" /><br/>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,py,go,rust,solidity,jest,postman,figma&perline=11" alt="Mobile, languages and tools" /><br/>
-  <img src="https://skillicons.dev/icons?i=docker,aws,gcp,vercel,cloudflare,nginx,linux,git,githubactions&perline=9" alt="Cloud and DevOps" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,flutter,nestjs,mongodb,postgres,tailwind,docker,aws&perline=11" alt="Core stack" /><br/>
+  <img src="https://skillicons.dev/icons?i=js,redux,graphql,express,redis,firebase,supabase,prisma,mysql,vercel,git&perline=11" alt="Frameworks, databases and platforms" /><br/>
+  <img src="https://skillicons.dev/icons?i=dart,kotlin,androidstudio,py,go,rust,solidity,gcp,cloudflare,nginx,linux&perline=11" alt="Languages, mobile and infrastructure" /><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,sass,vite,webpack,jest,postman,figma,githubactions&perline=9" alt="Tooling" />
 </p>
 
 <picture>
