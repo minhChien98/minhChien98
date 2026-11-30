@@ -1,66 +1,42 @@
-<h1 align="center">Hi, I'm Hoàng Minh Chiến 👋</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minhChien98/minhChien98/output/banner-dark.svg" />
+  <img width="100%" alt="Hoàng Minh Chiến — Full-stack Developer · TypeScript · Next.js · Node.js" src="https://raw.githubusercontent.com/minhChien98/minhChien98/output/banner.svg" />
+</picture>
 
-<p align="center">
-  <a href="https://github.com/minhChien98">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Full-stack+Developer+%E2%80%A2+TypeScript+lover;Next.js+%C2%B7+React+%C2%B7+Node.js+%C2%B7+MongoDB;Building+AI+products%2C+bots+%26+Web3+tools;Shipping+since+2018+%F0%9F%9A%80" alt="Typing intro" />
-  </a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minhChien98/minhChien98/output/overview-dark.svg" />
+  <img width="100%" alt="GitHub overview: contributions, projects and activity, including private work" src="https://raw.githubusercontent.com/minhChien98/minhChien98/output/overview.svg" />
+</picture>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Based%20in-Vietnam-DA251D?style=flat-square" alt="Vietnam" />
-  <img src="https://img.shields.io/badge/Focus-Full--stack%20Web-2F81F7?style=flat-square" alt="Full-stack" />
-  <img src="https://img.shields.io/badge/Coding%20since-2018-238636?style=flat-square" alt="Since 2018" />
-  <img src="https://komarev.com/ghpvc/?username=minhChien98&style=flat-square&color=8957E5&label=Profile+views" alt="Profile views" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minhChien98/minhChien98/output/languages-dark.svg" />
+  <img width="49.5%" alt="Languages used across all projects" src="https://raw.githubusercontent.com/minhChien98/minhChien98/output/languages.svg" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minhChien98/minhChien98/output/activity-dark.svg" />
+  <img width="49.5%" alt="Contributions per year, public and private" src="https://raw.githubusercontent.com/minhChien98/minhChien98/output/activity.svg" />
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minhChien98/minhChien98/output/stack-dark.svg" />
+  <img width="100%" alt="Frameworks and tools used, counted across all projects" src="https://raw.githubusercontent.com/minhChien98/minhChien98/output/stack.svg" />
+</picture>
 
 ### 🧑‍💻 About me
 
-- 🌐 Full-stack developer, mostly **TypeScript** end to end — from the UI down to the database.
-- ⚛️ Frontend with **Next.js / React**, Tailwind CSS and Ant Design; state & data with React Query and Jotai.
-- 🛠️ Backend with **Node.js / Express**, MongoDB, AWS S3 and media pipelines (FFmpeg).
-- 🤖 I build **AI-powered products**, **Telegram bots** and automation tools.
-- ⛓️ Experience with **Web3**: on-chain apps, wallets, trading & monitoring tools (ethers.js, ccxt).
-- 📱 Started out on mobile with **React Native** and **Flutter**, still happy to ship apps.
-- 🌱 Currently exploring **Go** and **Rust**.
+- 🌐 Full-stack developer working mostly in **TypeScript**, from the UI down to the database.
+- ⚛️ **Next.js / React** with Tailwind & React Query on the front, **Node.js / Express / NestJS** with MongoDB on the back.
+- 🤖 I build **AI-powered products**, **Telegram bots**, automation and **Web3** tools.
+- 📱 Started on mobile with **Flutter** and **React Native**, still happy to ship apps.
+- 🔒 Most of my work lives in **private repos** — the stats above include them (aggregated, no code or names exposed).
 
-### 🧰 Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,mongodb,postgres,redis&perline=10" alt="Web stack" /><br/>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,go,rust,python,docker,aws,git,linux,vite,vitest,figma&perline=13" alt="Other tools" />
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,nestjs,mongodb,postgres,firebase,flutter,docker,aws,git&perline=15" alt="Tech stack icons" />
 </p>
 
-### 🚀 What I work on
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minhChien98/minhChien98/output/github-snake-dark.svg" />
+  <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/minhChien98/minhChien98/output/github-snake.svg" />
+</picture>
 
-| Area | What I build |
-| --- | --- |
-| 🌐 **Web apps** | Landing pages, dashboards and admin panels with Next.js, Tailwind & Ant Design |
-| 🛠️ **Backends & APIs** | REST APIs on Node/Express + MongoDB, file/media processing, S3 storage, cron jobs |
-| 🤖 **AI & automation** | AI-powered web products, Telegram bots, Google Sheets & API integrations |
-| ⛓️ **Web3** | dApp frontends, wallet integrations, on-chain monitoring & trading tools |
-| 📱 **Mobile** | Cross-platform apps with React Native and Flutter |
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=minhChien98&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=minhChien98&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-### 🐍 Contribution snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minhChien98/minhChien98/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/minhChien98/minhChien98/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/minhChien98/minhChien98/output/github-snake.svg" />
-  </picture>
-</p>
-
----
-
-<p align="center">
-  <i>Open to interesting projects and collaborations — feel free to reach out! ✨</i>
-</p>
+<sub>Stats cards are generated daily by a GitHub Action in this repo from the GitHub API.</sub>
