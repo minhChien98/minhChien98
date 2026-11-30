@@ -49,6 +49,16 @@
   <img height="165" src="https://streak-stats.demolab.com?user=minhChien98&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
+### 🐍 Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minhChien98/minhChien98/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/minhChien98/minhChien98/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/minhChien98/minhChien98/output/github-snake.svg" />
+  </picture>
+</p>
+
 ---
 
 <p align="center">
