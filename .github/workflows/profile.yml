@@ -14,8 +14,6 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    env:
-      METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -32,11 +30,13 @@ jobs:
           mkdir -p dist
           cp prev/*.svg dist/ 2>/dev/null || true
 
+      # The token is scoped to this step only, never exposed to third-party actions.
       - name: Generate stats cards (includes private repos)
-        if: ${{ env.METRICS_TOKEN != '' }}
         env:
           GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
-        run: node scripts/generate-cards.mjs dist
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "METRICS_TOKEN not set, keeping previous cards"; exit 0; fi
+          node scripts/generate-cards.mjs dist
 
       - name: Generate snake SVGs
         uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
