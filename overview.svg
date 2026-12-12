@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="124" viewBox="0 0 830 124" role="img" aria-label="GitHub overview">
+<rect x="0.5" y="0.5" width="829" height="123" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+
+
+
+<text x="40" y="56" fill="#1f2328" font-size="28" font-weight="700" letter-spacing="-0.5">90</text>
+<text x="40" y="78" fill="#1f2328" font-size="13" font-weight="600">projects</text>
+<text x="40" y="96" fill="#59636e" font-size="11.5">70 private · 27 with teams</text>
+<line x1="180.4" y1="26" x2="180.4" y2="98" stroke="#eaeef2" stroke-width="1"/>
+<text x="196.4" y="56" fill="#1f2328" font-size="28" font-weight="700" letter-spacing="-0.5">8+ years</text>
+<text x="196.4" y="78" fill="#1f2328" font-size="13" font-weight="600">building software</text>
+<text x="196.4" y="96" fill="#59636e" font-size="11.5">since 2018</text>
+<line x1="336.8" y1="26" x2="336.8" y2="98" stroke="#eaeef2" stroke-width="1"/>
+<text x="352.8" y="56" fill="#1f2328" font-size="28" font-weight="700" letter-spacing="-0.5">20</text>
+<text x="352.8" y="78" fill="#1f2328" font-size="13" font-weight="600">frameworks &amp; tools</text>
+<text x="352.8" y="96" fill="#59636e" font-size="11.5">used across real projects</text>
+<line x1="493.20000000000005" y1="26" x2="493.20000000000005" y2="98" stroke="#eaeef2" stroke-width="1"/>
+<text x="509.20000000000005" y="56" fill="#1f2328" font-size="28" font-weight="700" letter-spacing="-0.5">407</text>
+<text x="509.20000000000005" y="78" fill="#1f2328" font-size="13" font-weight="600">contributions</text>
+<text x="509.20000000000005" y="96" fill="#59636e" font-size="11.5">in the last 12 months</text>
+<line x1="649.6" y1="26" x2="649.6" y2="98" stroke="#eaeef2" stroke-width="1"/>
+<text x="665.6" y="56" fill="#1f2328" font-size="28" font-weight="700" letter-spacing="-0.5">678</text>
+<text x="665.6" y="78" fill="#1f2328" font-size="13" font-weight="600">total contributions</text>
+<text x="665.6" y="96" fill="#59636e" font-size="11.5">public + private</text>
+</g>
+</svg>
