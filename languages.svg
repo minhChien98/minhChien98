@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="280" viewBox="0 0 410 280" role="img" aria-label="Languages">
+<rect x="0.5" y="0.5" width="409" height="279" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="24" y="36" fill="#1f2328" font-size="15" font-weight="600">Languages</text>
+<text x="386" y="36" fill="#59636e" font-size="12" text-anchor="end">across 90 projects</text>
+<clipPath id="lb"><rect x="24" y="58" width="362" height="12" rx="4"/></clipPath><g clip-path="url(#lb)"><rect x="24.0" y="58" width="143.9" height="12" fill="#257de0"/><rect x="169.9" y="58" width="73.5" height="12" fill="#f47230"/><rect x="245.4" y="58" width="46.5" height="12" fill="#00b894"/><rect x="293.9" y="58" width="43.8" height="12" fill="#f2a600"/><rect x="339.6" y="58" width="20.1" height="12" fill="#ee7fac"/><rect x="361.7" y="58" width="5.2" height="12" fill="#008a17"/><rect x="368.9" y="58" width="5.2" height="12" fill="#6a4ce2"/><rect x="376.1" y="58" width="9.9" height="12" fill="#8c959f"/></g><rect x="24" y="96" width="10" height="10" rx="3" fill="#257de0"/>
+<text x="42" y="106" fill="#1f2328" font-size="13" font-weight="600">TypeScript</text>
+<text x="42" y="123" fill="#59636e" font-size="12">41.4%</text>
+<rect x="205" y="96" width="10" height="10" rx="3" fill="#f47230"/>
+<text x="223" y="106" fill="#1f2328" font-size="13" font-weight="600">HTML</text>
+<text x="223" y="123" fill="#59636e" font-size="12">21.1%</text>
+<rect x="24" y="138" width="10" height="10" rx="3" fill="#00b894"/>
+<text x="42" y="148" fill="#1f2328" font-size="13" font-weight="600">JavaScript</text>
+<text x="42" y="165" fill="#59636e" font-size="12">13.4%</text>
+<rect x="205" y="138" width="10" height="10" rx="3" fill="#f2a600"/>
+<text x="223" y="148" fill="#1f2328" font-size="13" font-weight="600">Dart</text>
+<text x="223" y="165" fill="#59636e" font-size="12">12.6%</text>
+<rect x="24" y="180" width="10" height="10" rx="3" fill="#ee7fac"/>
+<text x="42" y="190" fill="#1f2328" font-size="13" font-weight="600">CSS</text>
+<text x="42" y="207" fill="#59636e" font-size="12">5.8%</text>
+<rect x="205" y="180" width="10" height="10" rx="3" fill="#008a17"/>
+<text x="223" y="190" fill="#1f2328" font-size="13" font-weight="600">Rust</text>
+<text x="223" y="207" fill="#59636e" font-size="12">1.5%</text>
+<rect x="24" y="222" width="10" height="10" rx="3" fill="#6a4ce2"/>
+<text x="42" y="232" fill="#1f2328" font-size="13" font-weight="600">Go</text>
+<text x="42" y="249" fill="#59636e" font-size="12">1.5%</text>
+<rect x="205" y="222" width="10" height="10" rx="3" fill="#8c959f"/>
+<text x="223" y="232" fill="#1f2328" font-size="13" font-weight="600">Other</text>
+<text x="223" y="249" fill="#59636e" font-size="12">2.8%</text>
+</g>
+</svg>
